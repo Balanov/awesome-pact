@@ -4,15 +4,22 @@
 import { readFileSync } from "node:fs";
 
 const NL = String.fromCharCode(10);
+const FENCE = String.fromCharCode(96).repeat(3);
 const text = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const lines = text.split(NL);
 const problems = [];
 const seen = new Map();
 const sections = new Map();
 let section = "";
+let inFence = false;
 
 for (let i = 0; i < lines.length; i += 1) {
   const line = lines[i];
+  if (line.trim().startsWith(FENCE)) {
+    inFence = !inFence;
+    continue;
+  }
+  if (inFence) continue;
   if (line.startsWith("## ")) {
     section = line.slice(3).trim();
     if (section !== "Contents" && !sections.has(section)) sections.set(section, []);

@@ -29,10 +29,10 @@ implementations, the merchants, the adapters and the writing - and it exists to 
 
 - [pact](https://github.com/Balanov/pact) - the specification, the reference CLI, the JSON Schema and
   the conformance vectors. Also a GitHub template: fork it for your domain and keep the vectors.
-- [SPEC.md](https://github.com/Balanov/pact/blob/main/SPEC.md) - the wire format: canonical JSON,
-  SHA-256 digests, four steps, eighteen rejection codes.
 - [SKILL.md](https://github.com/Balanov/pact/blob/main/SKILL.md) - the agent-facing summary, for tools
   that read the format.
+- [SPEC.md](https://github.com/Balanov/pact/blob/main/SPEC.md) - the wire format: canonical JSON,
+  SHA-256 digests, four steps, eighteen rejection codes.
 
 ## Implementations
 
@@ -40,10 +40,10 @@ implementations, the merchants, the adapters and the writing - and it exists to 
 
 - [attest](https://github.com/Balanov/attest) - independent Go verifier. One static binary, standard
   library only, offline, fail-closed. Runs the reference vectors unmodified.
-- [pact.mjs](https://github.com/Balanov/pact/blob/main/pact.mjs) - the reference implementation of the
-  format, Node.js 20+, zero runtime dependencies.
 - [pact-store](https://github.com/Balanov/pact-store) - a reference merchant with a browser demo you
   can run locally in thirty seconds.
+- [pact.mjs](https://github.com/Balanov/pact/blob/main/pact.mjs) - the reference implementation of the
+  format, Node.js 20+, zero runtime dependencies.
 
 ## Conformance and verification
 
@@ -63,11 +63,11 @@ implementations, the merchants, the adapters and the writing - and it exists to 
 
 ## Related formats
 
+- [A2A](https://github.com/a2aproject/A2A) - how agents talk to agents.
+- [AP2](https://github.com/ap2-protocol) - agent payment protocols, the neighbouring problem.
 - [LATCH](https://github.com/Balanov/latch) - the same four-step shape for agent-to-service calls
   that do not move money.
 - [MCP](https://github.com/modelcontextprotocol) - how agents talk to tools.
-- [A2A](https://github.com/a2aproject/A2A) - how agents talk to agents.
-- [AP2](https://github.com/ap2-protocol) - agent payment protocols, the neighbouring problem.
 
 ## Contributing
 
