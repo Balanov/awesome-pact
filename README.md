@@ -15,6 +15,8 @@ trusting the agent, the merchant or the machine in between.
 The point of a format is that it is not owned by one implementation. This list collects the
 implementations, the merchants, the adapters and the writing - and it exists to be added to.
 
+PACT here means Protocol for Agent-initiated Commerce Transactions - the format in [github.com/Balanov/pact](https://github.com/Balanov/pact), not the unrelated PACT by openpactprotocol.
+
 ## Contents
 
 - [The format](#the-format)
