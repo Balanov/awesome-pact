@@ -8,16 +8,17 @@ const text = readFileSync(new URL("../README.md", import.meta.url), "utf8");
 const lines = text.split(NL);
 const problems = [];
 const seen = new Map();
-let section = "";
 const sections = new Map();
+let section = "";
 
 for (let i = 0; i < lines.length; i += 1) {
   const line = lines[i];
   if (line.startsWith("## ")) {
     section = line.slice(3).trim();
-    if (!sections.has(section)) sections.set(section, []);
+    if (section !== "Contents" && !sections.has(section)) sections.set(section, []);
     continue;
   }
+  if (section === "Contents") continue;
   if (!line.startsWith("- [")) continue;
   const openName = line.indexOf("](");
   if (openName < 0) {
@@ -31,8 +32,13 @@ for (let i = 0; i < lines.length; i += 1) {
     continue;
   }
   const url = line.slice(openName + 2, closeUrl);
-  const rest = line.slice(closeUrl + 1).trim();
-  if (!rest || rest === "-") {
+  let description = line.slice(closeUrl + 1).trim();
+  let j = i + 1;
+  while (j < lines.length && lines[j].startsWith("  ") && !lines[j].startsWith("- ") && lines[j].trim()) {
+    description = description + " " + lines[j].trim();
+    j += 1;
+  }
+  if (!description || description === "-") {
     problems.push("line " + (i + 1) + ": entry " + name + " has no description");
   }
   if (seen.has(url)) {
