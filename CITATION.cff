@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Awesome PACT in your work, please cite it as below."
+title: "Awesome PACT: implementations, merchants and adapters for verifiable agent payments"
+abstract: "A curated list of implementations, conformance tooling, merchants and writing for the PACT agent payment trail format."
+version: 1.0.0
+date-released: "2026-11-28"
+license: CC0-1.0
+repository-code: "https://github.com/Balanov/awesome-pact"
+type: software
+authors:
+  - family-names: Balanov
+    given-names: Anton
+keywords:
+  - awesome
+  - agents
+  - agent-payments
+  - pact
+  - curated-list

@@ -1,0 +1,90 @@
+<div align="center">
+  <h1>Awesome PACT</h1>
+  <p><strong>Implementations, merchants, adapters and writing about verifiable agent payments.</strong></p>
+  <p>
+    <a href="https://awesome.re/badge-flat.svg">awesome</a> ·
+    <a href="https://github.com/Balanov/pact">the format</a> ·
+    <a href="https://github.com/Balanov/pact/blob/main/SPEC.md">spec</a>
+  </p>
+</div>
+
+PACT is a small format for agent-initiated payments: **quote, consent, commit, receipt**, every step
+hashed and chained to the one before it, so anybody can replay the trail offline afterwards without
+trusting the agent, the merchant or the machine in between.
+
+The point of a format is that it is not owned by one implementation. This list collects the
+implementations, the merchants, the adapters and the writing - and it exists to be added to.
+
+## Contents
+
+- [The format](#the-format)
+- [Implementations](#implementations)
+- [Conformance and verification](#conformance-and-verification)
+- [Merchants and adapters](#merchants-and-adapters)
+- [Writing and talks](#writing-and-talks)
+- [Related formats](#related-formats)
+- [Contributing](#contributing)
+
+## The format
+
+- [pact](https://github.com/Balanov/pact) - the specification, the reference CLI, the JSON Schema and
+  the conformance vectors. Also a GitHub template: fork it for your domain and keep the vectors.
+- [SPEC.md](https://github.com/Balanov/pact/blob/main/SPEC.md) - the wire format: canonical JSON,
+  SHA-256 digests, four steps, eighteen rejection codes.
+- [SKILL.md](https://github.com/Balanov/pact/blob/main/SKILL.md) - the agent-facing summary, for tools
+  that read the format.
+
+## Implementations
+
+<!-- Add yours here, alphabetically, one line: - [name](url) - what it does. -->
+
+- [attest](https://github.com/Balanov/attest) - independent Go verifier. One static binary, standard
+  library only, offline, fail-closed. Runs the reference vectors unmodified.
+- [pact.mjs](https://github.com/Balanov/pact/blob/main/pact.mjs) - the reference implementation of the
+  format, Node.js 20+, zero runtime dependencies.
+- [pact-store](https://github.com/Balanov/pact-store) - a reference merchant with a browser demo you
+  can run locally in thirty seconds.
+
+## Conformance and verification
+
+- [pact-conformance](https://github.com/Balanov/pact-conformance) - a GitHub Action that verifies a
+  payment trail in CI and fails the build on any rejection. Ships a badge.
+- [vectors](https://github.com/Balanov/pact/tree/main/vectors) - the conformance vectors themselves: one
+  valid trail and four that must be rejected. If your implementation disagrees with them, one of the
+  two is wrong.
+
+## Merchants and adapters
+
+<!-- Add yours here: a merchant, a payment provider, a storefront, or an adapter to one. -->
+
+## Writing and talks
+
+<!-- Add yours here: articles, posts, videos, talks. -->
+
+## Related formats
+
+- [LATCH](https://github.com/Balanov/latch) - the same four-step shape for agent-to-service calls
+  that do not move money.
+- [MCP](https://github.com/modelcontextprotocol) - how agents talk to tools.
+- [A2A](https://github.com/a2aproject/A2A) - how agents talk to agents.
+- [AP2](https://github.com/ap2-protocol) - agent payment protocols, the neighbouring problem.
+
+## Contributing
+
+Add one line, alphabetically, in the section that fits:
+
+```markdown
+- [name](https://github.com/owner/repo) - what it does, in one sentence.
+```
+
+Requirements: the project must be public, it must implement or use PACT, and it must have a link
+that works. A conformance badge or a passing run of the vectors is the strongest possible claim -
+please mention it.
+
+If you built an implementation, open a pull request. If you disagree with a rule, open an issue on
+the format repository instead: a divergence is worth more than a line in a list.
+
+## License
+
+This list is [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). The projects it lists
+keep their own licences.

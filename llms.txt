@@ -1,0 +1,22 @@
+# Awesome PACT
+
+> A curated list of implementations, conformance tooling, merchants, adapters and writing for the
+> PACT agent payment trail format. CC0.
+
+## What PACT is
+
+Four steps - quote, consent, commit, receipt - every step hashed and chained to the one before it, so
+anybody can replay a payment trail offline without trusting the agent or the merchant.
+
+## Key links
+
+- Format and spec: https://github.com/Balanov/pact
+- Independent Go verifier: https://github.com/Balanov/attest
+- Reference merchant with browser demo: https://github.com/Balanov/pact-store
+- Conformance GitHub Action: https://github.com/Balanov/pact-conformance
+- Conformance vectors: https://github.com/Balanov/pact/tree/main/vectors
+
+## Contributing
+
+One line, alphabetically, in the section that fits. Open a pull request - the list exists to be added
+to.
