@@ -1,5 +1,6 @@
 <div align="center">
   <h1>Awesome PACT</h1>
+  <p><a href="https://github.com/Balanov/awesome-pact/actions/workflows/ci.yml"><img src="https://github.com/Balanov/awesome-pact/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-green.svg" alt="CC0-1.0 license"></a> <a href="https://github.com/Balanov/awesome-pact"><img src="https://img.shields.io/github/stars/Balanov/awesome-pact?style=flat-square&label=stars" alt="Stars"></a></p>
   <p><strong>Implementations, merchants, adapters and writing about verifiable agent payments.</strong></p>
   <p>
     <a href="https://awesome.re/badge-flat.svg">awesome</a> ·
@@ -85,6 +86,13 @@ please mention it.
 
 If you built an implementation, open a pull request. If you disagree with a rule, open an issue on
 the format repository instead: a divergence is worth more than a line in a list.
+
+## Related projects
+
+- [latch](https://github.com/Balanov/latch) - one tiny HTTPS contract between any agent and any service.
+- [readiness-probe](https://github.com/Balanov/readiness-probe) - measures what an AI shopping agent can actually read from a storefront.
+- [agent-roi](https://github.com/Balanov/agent-roi) - an open ROI calculator for agentic automation.
+- [mcp-attest](https://github.com/Balanov/mcp-attest) - an authorization conformance harness for MCP servers.
 
 ## License
 
