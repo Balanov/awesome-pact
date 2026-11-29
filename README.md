@@ -68,8 +68,6 @@ PACT here means Protocol for Agent-initiated Commerce Transactions - the format 
 
 - [A2A](https://github.com/a2aproject/A2A) - how agents talk to agents.
 - [AP2](https://github.com/ap2-protocol) - agent payment protocols, the neighbouring problem.
-- [LATCH](https://github.com/Balanov/latch) - the same four-step shape for agent-to-service calls
-  that do not move money.
 - [MCP](https://github.com/modelcontextprotocol) - how agents talk to tools.
 
 ## Contributing
@@ -89,10 +87,10 @@ the format repository instead: a divergence is worth more than a line in a list.
 
 ## Related projects
 
-- [latch](https://github.com/Balanov/latch) - one tiny HTTPS contract between any agent and any service.
-- [readiness-probe](https://github.com/Balanov/readiness-probe) - measures what an AI shopping agent can actually read from a storefront.
 - [agent-roi](https://github.com/Balanov/agent-roi) - an open ROI calculator for agentic automation.
+- [latch](https://github.com/Balanov/latch) - one tiny HTTPS contract between any agent and any service.
 - [mcp-attest](https://github.com/Balanov/mcp-attest) - an authorization conformance harness for MCP servers.
+- [readiness-probe](https://github.com/Balanov/readiness-probe) - measures what an AI shopping agent can actually read from a storefront.
 
 ## License
 
