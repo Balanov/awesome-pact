@@ -45,12 +45,23 @@ for name in REPOS:
     except Exception as error:  # noqa: BLE001
         repos[name] = {"error": str(error)[:120]}
 
+def recent_downloads(name, attempts=4):
+    """pypistats answers 429 to a burst, so wait and ask again before giving up."""
+    url = "https://pypistats.org/api/packages/%s/recent" % name
+    for attempt in range(attempts):
+        try:
+            return fetch(url)["data"]
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503) or attempt == attempts - 1:
+                return {"error": str(error)[:120]}
+            time.sleep(6 * (attempt + 1))
+        except Exception as error:  # noqa: BLE001
+            return {"error": str(error)[:120]}
+
+
 pypi = {}
 for name in PYPI:
-    try:
-        pypi[name] = fetch("https://pypistats.org/api/packages/%s/recent" % name)["data"]
-    except Exception as error:  # noqa: BLE001
-        pypi[name] = {"error": str(error)[:120]}
+    pypi[name] = recent_downloads(name)
 
 npm = {}
 for name in NPM:
