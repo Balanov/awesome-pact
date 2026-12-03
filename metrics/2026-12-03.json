@@ -112,7 +112,9 @@
   },
   "pypi": {
     "mcp-attest": {
-      "error": "HTTP Error 429: Too Many Requests"
+      "last_day": 13,
+      "last_month": 1616,
+      "last_week": 115
     },
     "priemka": {
       "last_day": 6,
