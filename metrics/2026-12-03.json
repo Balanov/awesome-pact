@@ -10,7 +10,7 @@
     "shim": {
       "stars": 85,
       "forks": 16,
-      "issues": 1,
+      "issues": 0,
       "watchers": 1
     },
     "verdict": {
@@ -112,9 +112,7 @@
   },
   "pypi": {
     "mcp-attest": {
-      "last_day": 13,
-      "last_month": 1616,
-      "last_week": 115
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "priemka": {
       "last_day": 6,
@@ -123,22 +121,14 @@
     }
   },
   "npm_last_week": {
-    "pact-agent-payments": {
-      "error": "HTTP Error 404: Not Found"
-    },
-    "pact-store": {
-      "error": "HTTP Error 404: Not Found"
-    },
-    "latch-protocol": {
-      "error": "HTTP Error 404: Not Found"
-    },
-    "until-product-loop": {
-      "error": "HTTP Error 404: Not Found"
-    }
+    "pact-agent-payments": 0,
+    "pact-store": 0,
+    "latch-protocol": 0,
+    "until-product-loop": 0
   },
   "totals": {
     "stars": 316,
     "forks": 53,
-    "issues": 7
+    "issues": 6
   }
 }
