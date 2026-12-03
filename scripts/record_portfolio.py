@@ -8,6 +8,7 @@ import json
 import os
 import pathlib
 import time
+import urllib.error
 import urllib.request
 
 OWNER = "Balanov"
@@ -55,6 +56,9 @@ npm = {}
 for name in NPM:
     try:
         npm[name] = fetch("https://api.npmjs.org/downloads/point/last-week/%s" % name)["downloads"]
+    except urllib.error.HTTPError as error:
+        # the downloads API answers 404 for a package nobody has downloaded yet
+        npm[name] = 0 if error.code == 404 else {"error": str(error)[:120]}
     except Exception as error:  # noqa: BLE001
         npm[name] = {"error": str(error)[:120]}
 
