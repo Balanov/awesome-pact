@@ -9,6 +9,18 @@
   </p>
 </div>
 
+**The problem.** There is no single place where the implementations, merchants and tooling for verifiable agent payments are listed.
+
+**What you get.**
+
+- One line per project, alphabetically, in the section that fits.
+- The format itself is open - the spec, the vectors and the schema are public.
+- Implementations get a conformance badge, so the claim is checkable.
+- Every listed project must be public and must actually use PACT.
+- One pull request to add yours.
+- CC0-1.0: the list itself is public domain.
+
+
 PACT is a small format for agent-initiated payments: **quote, consent, commit, receipt**, every step
 hashed and chained to the one before it, so anybody can replay the trail offline afterwards without
 trusting the agent, the merchant or the machine in between.
