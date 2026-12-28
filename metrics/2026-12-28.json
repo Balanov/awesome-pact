@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-28",
+  "repos": {
+    "uncut": {
+      "stars": 106,
+      "forks": 29,
+      "issues": 29,
+      "watchers": 2
+    },
+    "shim": {
+      "stars": 87,
+      "forks": 18,
+      "issues": 1,
+      "watchers": 1
+    },
+    "verdict": {
+      "stars": 40,
+      "forks": 3,
+      "issues": 0,
+      "watchers": 1
+    },
+    "skein": {
+      "stars": 25,
+      "forks": 2,
+      "issues": 0,
+      "watchers": 0
+    },
+    "latch": {
+      "stars": 25,
+      "forks": 4,
+      "issues": 0,
+      "watchers": 0
+    },
+    "equal": {
+      "stars": 31,
+      "forks": 3,
+      "issues": 0,
+      "watchers": 0
+    },
+    "until": {
+      "stars": 1,
+      "forks": 1,
+      "issues": 0,
+      "watchers": 0
+    },
+    "mcp-attest": {
+      "stars": 14,
+      "forks": 3,
+      "issues": 0,
+      "watchers": 0
+    },
+    "asbuilt": {
+      "stars": 1,
+      "forks": 1,
+      "issues": 0,
+      "watchers": 0
+    },
+    "priemka": {
+      "stars": 0,
+      "forks": 1,
+      "issues": 0,
+      "watchers": 0
+    },
+    "held": {
+      "stars": 1,
+      "forks": 1,
+      "issues": 0,
+      "watchers": 0
+    },
+    "pact": {
+      "stars": 1,
+      "forks": 0,
+      "issues": 3,
+      "watchers": 0
+    },
+    "attest": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 1,
+      "watchers": 0
+    },
+    "pact-store": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 2,
+      "watchers": 0
+    },
+    "pact-conformance": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "watchers": 0
+    },
+    "awesome-pact": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "watchers": 0
+    },
+    "readiness-probe": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "watchers": 0
+    },
+    "agent-roi": {
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "watchers": 0
+    }
+  },
+  "pypi": {
+    "mcp-attest": {
+      "last_day": 77,
+      "last_month": 871,
+      "last_week": 234
+    },
+    "priemka": {
+      "last_day": 1,
+      "last_month": 114,
+      "last_week": 14
+    }
+  },
+  "npm_last_week": {
+    "pact-agent-payments": 25,
+    "pact-store": 21,
+    "latch-protocol": 447,
+    "until-product-loop": 19
+  },
+  "totals": {
+    "stars": 332,
+    "forks": 66,
+    "issues": 36
+  }
+}
