@@ -9,9 +9,16 @@
   </p>
 </div>
 
-[![From the offer to the receipt.](docs/readme/field-note.svg)](https://github.com/Balanov/pact)
+<a href="https://raw.githubusercontent.com/Balanov/awesome-pact/main/docs/readme/field-note.svg?inline=1"><img width="100%" src="https://raw.githubusercontent.com/Balanov/awesome-pact/main/docs/readme/field-note.svg?inline=1" alt="An offline PACT example from a EUR 146 offer to the matching receipt."></a>
 
-**[Read the format](https://github.com/Balanov/pact)** · Start with the specification, then try a sample trail and verify it offline.
+<details>
+<summary><strong>Follow the four steps and open the reference tools</strong></summary>
+
+1. [Read the format](https://github.com/Balanov/pact/blob/main/SPEC.md).
+2. [Create a reference trail](https://github.com/Balanov/pact-store).
+3. [Check it offline](https://github.com/Balanov/attest) or [verify it in CI](https://github.com/Balanov/pact-conformance).
+
+</details>
 
 **The problem.** There is no single place where the implementations, merchants and tooling for verifiable agent payments are listed.
 
