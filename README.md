@@ -9,6 +9,10 @@
   </p>
 </div>
 
+[![From the offer to the receipt.](docs/readme/field-note.svg)](https://github.com/Balanov/pact)
+
+**[Read the format](https://github.com/Balanov/pact)** · Start with the specification, then try a sample trail and verify it offline.
+
 **The problem.** There is no single place where the implementations, merchants and tooling for verifiable agent payments are listed.
 
 **What you get.**
