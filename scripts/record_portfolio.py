@@ -16,6 +16,7 @@ REPOS = [
     "uncut", "shim", "verdict", "skein", "latch", "equal", "until", "mcp-attest",
     "asbuilt", "priemka", "held", "pact", "attest", "pact-store",
     "pact-conformance", "awesome-pact", "readiness-probe", "agent-roi",
+    "agent-payments-pact", "merchant-pact",
 ]
 PYPI = ["mcp-attest", "priemka"]
 NPM = ["pact-agent-payments", "pact-store", "latch-protocol", "until-product-loop"]

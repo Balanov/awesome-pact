@@ -64,6 +64,8 @@ PACT here means Protocol for Agent-initiated Commerce Transactions - the format 
 
 <!-- Add yours here, alphabetically, one line: - [name](url) - what it does. -->
 
+- [agent-payments-pact](https://github.com/Balanov/agent-payments-pact) - the format as a template
+  instance for the agent-payments niche: the spec, the reference CLI and the canonical vectors.
 - [attest](https://github.com/Balanov/attest) - independent Go verifier. One static binary, standard
   library only, offline, fail-closed. Runs the reference vectors unmodified.
 - [pact-store](https://github.com/Balanov/pact-store) - a reference merchant with a browser demo you
@@ -82,6 +84,10 @@ PACT here means Protocol for Agent-initiated Commerce Transactions - the format 
 ## Merchants and adapters
 
 <!-- Add yours here: a merchant, a payment provider, a storefront, or an adapter to one. -->
+
+- [merchant-pact](https://github.com/Balanov/merchant-pact) - the shop side of the format: the
+  endpoint contract a shop implements, a reference shop in one file, and a runner that drives a
+  shop over HTTP and verifies the trail it hands back.
 
 ## Writing and talks
 
